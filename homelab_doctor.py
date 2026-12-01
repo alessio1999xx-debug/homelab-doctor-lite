@@ -36,7 +36,7 @@ import urllib.request
 from datetime import datetime, timedelta, timezone
 from typing import Any, Callable, Dict, Iterable, List, Optional, Sequence, Tuple
 
-__version__ = "0.1.0"
+__version__ = "0.1.1"
 
 CHECKS = ("images", "ports", "certs", "cron", "disk")
 OK, WARN, FAIL, SKIP, ERROR = "OK", "WARN", "FAIL", "SKIP", "ERROR"

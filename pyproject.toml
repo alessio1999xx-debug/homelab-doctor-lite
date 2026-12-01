@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "homelab-doctor"
-version = "0.1.0"
+version = "0.1.1"
 description = "Read-only health check for a homelab box: stale images, exposed ports, expiring certs, silent cron, disk."
 readme = "README.md"
 license = "MIT"

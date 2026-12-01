@@ -305,7 +305,7 @@ class TestCLI(unittest.TestCase):
         self.assertEqual(err, "")
         for title in ("Images", "Ports", "Certificates", "Cron", "Disk"):
             self.assertIn(title, out)
-        self.assertIn("homelab-doctor 0.1.0: demo", out)
+        self.assertIn("homelab-doctor %s: demo" % hd.__version__, out)
         self.assertIn("Read-only: nothing was changed on this host.", out)
         self.assertIn("newer tag 1.21.3", out)
         self.assertIn("UFW is active", out)
@@ -341,7 +341,7 @@ class TestCLI(unittest.TestCase):
         self.assertIn("Read-only health check", out)
         code, out, err = run("--version")
         self.assertEqual(code, 0)
-        self.assertIn("homelab-doctor 0.1.0", out + err)
+        self.assertIn("homelab-doctor %s" % hd.__version__, out + err)
 
     def test_live_hooks_ok_exit_zero(self):
         now = datetime(2026, 11, 20, tzinfo=timezone.utc)
